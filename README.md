@@ -58,7 +58,4 @@ control for a MeArm.
 
 ## Contact
 
-<!-- Fill these in, delete what you don't need. -->
-
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/YOUR_HANDLE)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![Telegram](https://img.shields.io/badge/@exort21-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/exort21)
