@@ -35,9 +35,9 @@ A multi-user assistant and a personal bot on the Claude API — keeps context, t
 tasks, messages first when there's a reason to.
 *Python, aiogram, Claude API, PostgreSQL*
 
-**Hardware.**
-A six-axis arm with an Intel RealSense, arm control through an ESP32, gesture
-control for a MeArm.
+**Gesture-controlled robot arms.**
+A six-axis arm driven by an Intel RealSense, hand control over an ESP32, and
+gesture control for a MeArm.
 *Python, C++, Arduino, ESP32*
 
 ## Tools
