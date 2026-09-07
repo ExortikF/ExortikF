@@ -47,14 +47,6 @@
     <circle cx="856" cy="182" r="7.5"/>
   </g>
 
-  <!-- пояснение -->
-  <g font-size="12">
-    <circle cx="642" cy="216" r="4.5" fill="#aab6c8"/>
-    <text x="654" y="220" fill="#7f8ea3">human arm</text>
-    <circle cx="762" cy="216" r="4.5" fill="#2da44e"/>
-    <text x="774" y="220" fill="#2da44e">robot follows</text>
-  </g>
-
   <!-- текст -->
   <text x="64" y="112" fill="#e6edf3" font-size="46" font-weight="700">Exortik</text>
   <text x="64" y="152" fill="#4a90d9" font-size="19" font-weight="600">Computer Vision · Robotics · LLM Agents</text>
