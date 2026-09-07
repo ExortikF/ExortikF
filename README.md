@@ -59,3 +59,4 @@ gesture control for a MeArm.
 ## Contact
 
 [![Telegram](https://img.shields.io/badge/@exort21-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/exort21)
+
