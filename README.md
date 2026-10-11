@@ -30,11 +30,6 @@ An exam-prep trainer for school maths: short quizzes, real-time 1v1 duels, ratin
 and leagues.
 *Python, FastAPI, PostgreSQL, Docker*
 
-**Telegram bots.**
-A multi-user assistant and a personal bot on the Claude API — keeps context, tracks
-tasks, messages first when there's a reason to.
-*Python, aiogram, Claude API, PostgreSQL*
-
 **Gesture-controlled robot arms.**
 A six-axis arm driven by an Intel RealSense, hand control over an ESP32, and
 gesture control for a MeArm.
