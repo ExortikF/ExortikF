@@ -1,55 +1,60 @@
 <img src="media/header.svg" alt="Exortik — Computer Vision, Robotics, LLM Agents" width="100%">
 
-<!-- No repository links yet: these projects aren't published, and every link
-     would 404. Add them once the repos are up. -->
+## About me
 
-## Projects
+First-year student of Applied Mathematics and Computer Science at South Ural State
+University (SUSU), track "AI, Deep Learning and Data Analysis". Since 2024 I've been
+building computer vision systems for robots — from training the models to making
+them work on real hardware.
 
-**SCARA arm that follows a human arm.**
-An overhead camera watches a person; the arm follows with its shoulder and elbow.
-The C30 drive only exposes speed over Modbus, so the position loop is closed in
-software on top of the speed mode. Three drives share one RS-485 bus, polled
-round-robin, six frames per sweep. Joint angles come from the directions between
-points rather than from the points themselves, so it doesn't matter where in frame
-the person stands. Offline voice commands: 11 out of 11 recognised.
-*Python, MediaPipe, pymodbus, RealSense, vosk*
+**ADAPT·CELL — project lead.**
+An adaptive sorting system: several cameras look at each item from different angles,
+and a SCARA arm sorts products by a combination of features. New classes are added
+from a web terminal, and the system retrains online. I lead the project and its
+software side. Funded by SUSU.
 
-**MineAI.**
-Minecraft agents that set their own goals: they perceive the world, plan through an
-LLM, act through code and remember what happened. A testbed for the parts that look
-easy in papers and aren't — spatial understanding, real-time reaction, memory.
-*Python, LLM, agent systems*
+**SCARA arm controlled by computer vision.**
+Built an industrial SCARA arm and a system that makes it follow a human arm. An IIR
+filter removes coordinate jitter; affine transforms map points from the camera frame
+to the robot frame. Presented the project to the Governor of the Chelyabinsk Region.
 
-**Litter detection for a street-cleaning robot.**
-Training YOLO to spot litter on the street, so a cleaning robot knows what to pick
-up and what to leave alone.
-*Python, YOLO, computer vision*
+**Gesture-controlled six-axis arm.**
+An Intel RealSense depth camera tracks the operator's hand, and the arm repeats its
+movements.
 
-**Botalka.**
-An exam-prep trainer for school maths: short quizzes, real-time 1v1 duels, ratings
-and leagues.
-*Python, FastAPI, PostgreSQL, Docker*
+**Also.**
+Mentor at Sirius.Summer, guiding five school students through their projects (since
+November 2026). Partnerships manager at LLM Arena (part-time, June – August 2026):
+built a database of AI startups and negotiated partnerships with startups abroad.
 
-**Gesture-controlled robot arms.**
-A six-axis arm driven by an Intel RealSense, hand control over an ESP32, and
-gesture control for a MeArm.
-*Python, C++, Arduino, ESP32*
+**Achievements.**
+- Top 5 on the leaderboard of the Yandex Lyceum Machine Learning programme; final
+  project — a convolutional neural network
+- Two-time prize winner at the regional stage of Big Challenges with a computer
+  vision robot
+- Prize winner of the Izumrud data analysis olympiad (UrFU)
+- International Youth Festival, Yekaterinburg (September 2026): SUSU sent me there
+  with the SCARA arm
 
 ## Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=google&logoColor=white)
 
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 
+![Intel RealSense](https://img.shields.io/badge/Intel%20RealSense-0071C5?style=for-the-badge&logo=intel&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ## Contact
 
