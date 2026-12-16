@@ -22,20 +22,6 @@ to the robot frame. Presented the project to the Governor of the Chelyabinsk Reg
 An Intel RealSense depth camera tracks the operator's hand, and the arm repeats its
 movements.
 
-**Also.**
-Mentor at Sirius.Summer, guiding five school students through their projects (since
-November 2026). Partnerships manager at LLM Arena (part-time, June – August 2026):
-built a database of AI startups and negotiated partnerships with startups abroad.
-
-**Achievements.**
-- Top 5 on the leaderboard of the Yandex Lyceum Machine Learning programme; final
-  project — a convolutional neural network
-- Two-time prize winner at the regional stage of Big Challenges with a computer
-  vision robot
-- Prize winner of the Izumrud data analysis olympiad (UrFU)
-- International Youth Festival, Yekaterinburg (September 2026): SUSU sent me there
-  with the SCARA arm
-
 ## Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
