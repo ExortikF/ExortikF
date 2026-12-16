@@ -1,4 +1,4 @@
-<img src="media/header.svg" alt="Exortik — Computer Vision, Robotics" width="100%">
+<img src="media/header.svg" alt="Prokhor Tkachuk — Computer Vision, Robotics" width="100%">
 
 ## About me
 

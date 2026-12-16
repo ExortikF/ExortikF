@@ -48,7 +48,7 @@
   </g>
 
   <!-- текст -->
-  <text x="64" y="112" fill="#e6edf3" font-size="46" font-weight="700">Exortik</text>
+  <text x="64" y="112" fill="#e6edf3" font-size="46" font-weight="700">Prokhor Tkachuk</text>
   <text x="64" y="152" fill="#4a90d9" font-size="19" font-weight="600">Computer Vision · Robotics</text>
   <rect x="64" y="180" width="360" height="3" rx="1.5" fill="url(#луч)"/>
 </svg>
